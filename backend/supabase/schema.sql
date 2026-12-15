@@ -1,5 +1,5 @@
 
--- Enable RLS on the files table
+-- Enable RLS on the files table rows
 ALTER TABLE files ENABLE ROW LEVEL SECURITY;
 
 -- Create storage bucket if it doesn't exist
